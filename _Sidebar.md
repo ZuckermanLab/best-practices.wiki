@@ -7,7 +7,7 @@
   </li>
   <li> Cluster Usage
     <ul>
-      <li>Sub-page</li>
+      <li>[Environment Modules](https://github.com/jdrusso/best-practices/wiki/Environment-Modules)</li>
       <li>Sub-page two</li>
     </ul>
   </li>
