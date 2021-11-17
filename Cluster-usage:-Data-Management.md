@@ -18,6 +18,8 @@ Exacloud has 3 main places you can store files.
 
 ## WESTPA
 
+_(Maybe move this to its own section)_
+
 WESTPA simulations generally/by default produce a huge number of very small files from running the dynamics. These get put in your `<WESTPA simulation directory>traj_segs/`.
 
 These files incur a **substantial amount of overhead** on the cluster filesystems, for a slough of reasons. There's typically not much to do about this, other than tar up your `traj_segs` if you don't need to directly access trajectory files. This can be a big help, because in addition to the compression from tarring it, that eliminates the overhead (which can be almost double the original file size in some cases).
