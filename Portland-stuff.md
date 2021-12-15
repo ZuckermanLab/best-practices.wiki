@@ -1,2 +1,4 @@
 # restaurants
-* Nicholas - Lebanese and Mediterranean cuisine - 1109 SE Madison St, Portland, OR 97214 
+| Name | type | location |
+| --- | ----------- |
+| Nicholas | Lebanese and Mediterranean cuisine |1109 SE Madison St, Portland, OR 97214 |
