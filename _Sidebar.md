@@ -3,6 +3,8 @@
     * [Data Management](./Cluster-usage%3A-Data-Management)
   * [Environment Modules](./Environment-Modules)
   * [Useful Tools](./Useful-Tools)
+  * [Useful code snippets](./Useful-code-snippets)
+    * [Plotting   Visualization](./Useful-code-snippets%3A-Plotting---Visualization)
   * [Version control](./Version-control)
 
 

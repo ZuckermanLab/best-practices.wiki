@@ -10,7 +10,9 @@
       "Home.md",
       "Cluster-usage.md",
       "Environment-Modules.md",
-      "Useful-Tools.md"
+      "Useful-Tools.md",
+      "Useful-code-snippets.md",
+      "Version-control.md"
     ]
   },
   "separator": ":-",
