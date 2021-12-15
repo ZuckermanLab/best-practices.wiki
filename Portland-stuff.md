@@ -1,5 +1,5 @@
 # restaurants
 
-| name  | type|
-| ------------- | ------------- |
-| Nicholas  | Lebanese and Mediterranean cuisine  |
+| name  | type| location|
+| ------------- | ------------- | ------------- |
+| Nicholas  | Lebanese and Mediterranean cuisine  | 109 SE Madison St, Portland, OR 97214 |
