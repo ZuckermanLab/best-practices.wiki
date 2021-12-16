@@ -11,3 +11,10 @@ Parallel implementation of bzip2 compression
 - <a href=https://github.com/jdrusso/best-practices/wiki/Environment-Modules> Environment Modules </a>
 
 Enables easy loading and unloading of environments for different programs
+
+## IDEs and IDE extensions
+
+- PyCharm is my go-to IDE for Python development
+    - I really like the [comments highlighter](https://plugins.jetbrains.com/plugin/12895-comments-highlighter) extension. I define `# !` to be shown in bold, and then I can have comments like `# ! Plot my data` and it makes a nice eye-catching bold "header"-looking comment in PyCharm.
+
+- VS Code is great too, just up to preference
