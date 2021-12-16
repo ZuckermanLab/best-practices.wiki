@@ -42,3 +42,8 @@ This has two huge benefits:
 * [Very good, minimal tutorial](https://rogerdudler.github.io/git-guide/)
 
 * [Tutorial with a little more depth](https://towardsdatascience.com/an-easy-beginners-guide-to-git-2d5a99682a4c)
+
+## Tools
+
+* I really recommend getting comfortable with at least basics from the command line
+* [SmartGit](https://www.syntevo.com/smartgit/) is in my opinion the best graphical client available. Super powerful, and simple enough.
