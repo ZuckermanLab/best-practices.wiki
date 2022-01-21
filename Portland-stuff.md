@@ -10,3 +10,9 @@
 | Kiva |  Very vegetarian friendly cafe - tea, acai bowls and Asian-y food | NW 24th and Raleigh  |  New-agey but good.  They had by far the best vegetarian Banh mi in the city but stopped making it ... ask for them to restart! (dan) |
 | Baerlic | Brewery w/Detroit pizza | SE Harrison and 11th  | Good pizza, spacious hangout including lots outdoors (dan) |
 |   |   |  |  |
+
+#attractions
+| name | comments |
+|---------|--------|
+| Smith-Bybee wetlands | Bald eagles, muskrats, kingfishers, what more could you want?  (dan) |
+| | |
