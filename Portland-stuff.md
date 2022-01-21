@@ -3,4 +3,9 @@
 | name  | type| location| comments|
 | ------------- | ------------- | ------------- |-------------------- |
 | Nicholas  | Lebanese and Mediterranean cuisine  | 109 SE Madison St, Portland, OR 97214 |  the best moderately priced middle eastern i've had (dan) |
+| Jacqueline  |  Seafood, upscale but not ridiculous | SE Clinton and 21st  |  A great restaurant: every dish is good, casual atmosphere, staff knows their stuff (dan) |
+| Dove Vivi  |  Pizza, deep with cornmeal/wheat crust  | SE Glisan and 28th  |  My favorite, what I often get for casual gatherings at our house (dan)
+| St. Honore  |  Bakery and full French cafe  | NW Thurman and 24th,  SE Division and 30something  |  Great bread, French cafe food, nice place to sit (dan) |
+| Fermenter  |  Vegan (healthy) comfort food | SE Belmont  | Best of its kind I know (dan) |
+| Kiva |  Very vegetarian friendly cafe - tea, acai bowls and Asian-y food | NW 24th and Raleigh  |  New-agey but good.  They had by far the best vegetarian Banh mi in the city but stopped making it ... ask for them to restart! (dan) |
 |   |   |  |  |
