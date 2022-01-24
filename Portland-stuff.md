@@ -10,9 +10,11 @@
 | Kiva |  Very vegetarian friendly cafe - tea, acai bowls and Asian-y food | NW 24th and Raleigh  |  New-agey but good.  They had by far the best vegetarian Banh mi in the city but stopped making it ... ask for them to restart! (dan) |
 | Baerlic | Brewery w/Detroit pizza | SE Harrison and 11th  | Good pizza, spacious hangout including lots outdoors (dan) |
 | Nak Won | Korean restaurant  | Beaverton |  Best Korean food I've found.  Why won't they do takeout during pandemic??  (dan) |
-|   |   |  |  |
+| Teote | Latin american food  | SE Portland | Absolutely fantastic food, their arepas are delicious. |
+| Cartopia | Food carts | SE Portland | Solid food cart pod, tons of different options |
+| Robotaco | Mexican food | SE Portland | Best nachos I've had in Portland, so far, and I don't say that lightly. |
 
-#attractions
+# attractions
 | name | comments |
 |---------|--------|
 | Smith-Bybee wetlands | Bald eagles, muskrats, kingfishers, what more could you want?  (dan) |
