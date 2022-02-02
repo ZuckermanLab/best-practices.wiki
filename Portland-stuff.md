@@ -13,9 +13,13 @@
 | Teote | Latin american food  | SE Portland | Absolutely fantastic food, their arepas are delicious. |
 | Cartopia | Food carts | SE Portland | Solid food cart pod, tons of different options |
 | Robotaco | Mexican food | SE Portland | Best nachos I've had in Portland, so far, and I don't say that lightly. |
+| Von Ebert Brewing | beer, pub grub | Pearl | Best IPA in Portland, and I don't say that lightly. (Jeremy) |
+| Taqueria Nueve | tacos, margaritas | SE Portland | If you are gonna spend $5 on a taco... or come for happy hour(s) Tues-Sun 4-6pm (Jeremy) | 
+| Kayo's Ramen Bar | ramen, craft beer & sake | NE Portland | consistently delicious clear-broth assari-style ramen (Jeremy) |
+
 
 # attractions
 | name | comments |
 |---------|--------|
 | Smith-Bybee wetlands | Bald eagles, muskrats, kingfishers, what more could you want?  (dan) |
-| | |
+| 4T Trail | Trail, Tram, Trolley, Train... right from the office door (Jeremy) |
