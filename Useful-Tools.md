@@ -1,5 +1,11 @@
 TODO: A list of some useful stuff people might not know about
 
+
+## Python auto-documentation
+- [pdoc](https://pdoc.dev)
+    - easily convert docstrings (which you should totally use) into html documentation
+
+## Other
 - pbzip2
 
 Parallel implementation of bzip2 compression
