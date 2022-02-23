@@ -4,7 +4,7 @@ TODO: A list of some useful stuff people might not know about
 ## Python auto-documentation
 - [pdoc](https://pdoc.dev)
     - easily convert docstrings (which you should totally use) into html documentation
-
+    - install: `pip install pdoc`. example usage: `pdoc demo.py` --> html documentation
 ## Other
 - pbzip2
 
